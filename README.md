@@ -121,8 +121,14 @@ This project was completed in a virtual home lab for professional development an
 ### Infrastructure and Active Directory
 [View infrastructure setup screenshots](lab-screenshots/01-infrastructure-setup)
 
+
 ### Help Desk Troubleshooting
-[View simulated Help Desk ticket screenshots](lab-screenshots/02-helpdesk-tickets)
+
+Completed five simulated IT support tickets covering authentication, account management, access control, and Group Policy.
+
+- [View detailed Help Desk ticket documentation](helpdesk-tickets.md)
+- [View Help Desk troubleshooting screenshots](lab-screenshots/02-helpdesk-tickets)
+
 
 ### Shared Folder Access and Security
 
