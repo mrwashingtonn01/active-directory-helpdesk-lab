@@ -115,3 +115,35 @@ Created and configured a Group Policy Object to automatically map the HR shared 
 Successfully built and tested a simulated corporate domain environment, gaining practical experience with common Help Desk and enterprise IT support responsibilities.
 
 This project was completed in a virtual home lab for professional development and preparation for an entry-level IT Support or Help Desk role.
+
+## Lab Documentation and Screenshots
+
+### Infrastructure and Active Directory
+[View infrastructure setup screenshots](lab-screenshots/01-infrastructure-setup)
+
+### Help Desk Troubleshooting
+[View simulated Help Desk ticket screenshots](lab-screenshots/02-helpdesk-tickets)
+
+### Shared Folder Access and Security
+
+Verified that authorized HR employees could access and modify files within a secured network share.
+
+![Authorized HR Access](lab-screenshots/03-shared-folder-permissions/29-authorized-hr-folder-access.png)
+
+![Successful File Modification](lab-screenshots/03-shared-folder-permissions/30-hr-file-modification-successful.png)
+
+[View all shared folder permission screenshots](lab-screenshots/03-shared-folder-permissions)
+
+### Group Policy and Network Drive Mapping
+
+Configured automatic H: drive mapping for HR employees and verified that the policy did not apply to IT employees.
+
+**Successful Drive Mapping**
+
+![HR Network Drive](lab-screenshots/04-group-policy/32-gpo-hr-drive-mapping-successful.png)
+
+**Unauthorized User Verification**
+
+![Restricted Drive Mapping](lab-screenshots/04-group-policy/33-gpo-drive-mapping-unauthorized-user.png)
+
+[View all Group Policy screenshots](lab-screenshots/04-group-policy)
